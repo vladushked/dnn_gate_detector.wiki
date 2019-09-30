@@ -1,0 +1,1 @@
+`export PYTHONPATH=$PYTHONPATH:$HOME/tensorflow1/models;$HOME/tensorflow1/models/research;$HOME/tensorflow1/models/research/slim;`
